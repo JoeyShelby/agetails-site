@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dog Age Calculator: Convert Dog Years to Human Years</title>
+<script>(function(q){window.__eq=q;addEventListener('error',function(e){if(!e.target||e.target===window)q.push(['e',e.message,e.filename,e.lineno,e.colno,e.error&&e.error.stack])});addEventListener('unhandledrejection',function(e){q.push(['r',e.reason])})})([])</script>
+<meta name="description" content="Use this dog age calculator to convert a dog&#39;s age to human years by size and breed, with life stage, lifespan progress, and practical care steps.">
+<link rel="canonical" href="https://agetails.com/">
+<meta property="og:title" content="Dog Age Calculator: Convert Dog Years to Human Years">
+<meta property="og:description" content="Use this dog age calculator to convert a dog&#39;s age to human years by size and breed, with life stage, lifespan progress, and practical care steps.">
+<meta property="og:url" content="https://agetails.com/">
+<meta property="og:site_name" content="AgeTails">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/media/share.55df3d908c.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dog Age Calculator: Convert Dog Years to Human Years">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dog Age Calculator: Convert Dog Years to Human Years">
+<meta name="twitter:description" content="Use this dog age calculator to convert a dog&#39;s age to human years by size and breed, with life stage, lifespan progress, and practical care steps.">
+<meta name="twitter:image" content="assets/media/share.55df3d908c.png">
+<meta name="twitter:image:alt" content="Dog Age Calculator: Convert Dog Years to Human Years">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/media/icon-192.30ee32f45f.png">
+<link rel="apple-touch-icon" href="assets/media/icon-180.223b91ad24.png">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/t-dog-age-calculator.03deccc71440.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dog Age Calculator","url":"https://agetails.com/","description":"Use this dog age calculator to convert a dog's age to human years by size and breed, with life stage, lifespan progress, and practical care steps.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script>window.pvuv=window.pvuv||function(){(window.pvuv.q=window.pvuv.q||[]).push(arguments)}</script>
+<script defer src="https://www.pvuv.ai/f.js" data-site="6VKqUwAS" data-api="https://in.pvuv.ai" data-release="v10"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  
+  
+  
+  
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="" aria-label="AgeTails home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img"><path d="M17 47 29.5 16c1.1-2.7 4.2-3.1 5.8-.7L48 47" fill="none" stroke="#FBF8F3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 38h21" fill="none" stroke="#FBF8F3" stroke-width="5" stroke-linecap="round"/><path d="M43 28c7.5-2.3 10-8.8 7.6-14.5" fill="none" stroke="#D97742" stroke-width="5" stroke-linecap="round"/><circle cx="51" cy="12" r="3.5" fill="#D97742"/></svg>
+        </span>
+        <span>AgeTails</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="">Dog calculator</a>
+        <a href="cat-age-calculator/">Cat calculator</a>
+        <a href="dog-years-to-human-years/">Dog age chart</a>
+        <a href="about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="tool-hero" aria-labelledby="page-heading">
+  <div class="container tool-heading-grid">
+    <h1 id="page-heading">Dog Age Calculator</h1>
+    <p class="tool-deck">Convert your dog's age to human years — by size and breed, not ×7</p>
+  </div>
+  <div class="container">
+    <div class="gf-tool-wrap" data-gf-tool="dog-age-calculator"><div class="agecalc" id="dog-age-calculator">
+  <div class="agecalc-mode-tabs" role="tablist" aria-label="Calculator mode">
+    <button type="button" role="tab" data-calc-mode="dog" aria-selected="true">Dog age</button>
+    <button type="button" role="tab" data-calc-mode="human" aria-selected="false">Human age</button>
+    <button type="button" role="tab" data-calc-mode="puppy" aria-selected="false">Puppy</button>
+  </div>
+
+  <div class="agecalc-controls">
+    <div class="agecalc-kicker">
+      <span id="agecalc-mode-label">Dog profile</span>
+      <span class="agecalc-live">Updates as you type</span>
+    </div>
+
+    <div class="agecalc-mode-panel" data-calc-panel="dog" role="tabpanel">
+      <div class="agecalc-age-row">
+        <label class="agecalc-field" for="dog-age-years">
+          <span>Age</span>
+          <span class="agecalc-input-unit"><input id="dog-age-years" type="number" min="0" max="30" step="1" inputmode="numeric" value="7" aria-describedby="dog-age-hint"><em>years</em></span>
+        </label>
+        <label class="agecalc-field" for="dog-age-months">
+          <span>Months</span>
+          <span class="agecalc-input-unit"><input id="dog-age-months" type="number" min="0" max="11" step="1" inputmode="numeric" value="0"><em>mo</em></span>
+        </label>
+      </div>
+      <p class="agecalc-hint" id="dog-age-hint">Use 0–11 additional months.</p>
+      <details class="agecalc-age-help" id="age-help">
+        <summary>Not sure how old your dog is?</summary>
+        <div class="agecalc-estimate-body">
+          <p class="agecalc-estimate-intro">Compare three visible clues. The result is a broad reference range, not a veterinary diagnosis or an exact age.</p>
+          <div class="agecalc-estimate-grid">
+            <label class="agecalc-field" for="self-teeth">
+              <span>1. Teeth</span>
+              <select id="self-teeth">
+                <option value="">Choose a clue</option>
+                <option data-min="0.17" data-max="0.58">Milk teeth (about 2–7 months)</option>
+                <option data-min="1" data-max="3">Clean adult teeth (about 1–3 years)</option>
+                <option data-min="4" data-max="8">Worn tooth surfaces (about 4–8 years)</option>
+                <option data-min="7" data-max="12">Visible tartar (about 7–12 years)</option>
+                <option data-min="10" data-max="18">Missing teeth (about 10–18 years)</option>
+              </select>
+            </label>
+            <label class="agecalc-field" for="self-eyes">
+              <span>2. Eyes</span>
+              <select id="self-eyes">
+                <option value="">Choose a clue</option>
+                <option data-min="0.17" data-max="5">Clear eyes (about 2 months–5 years)</option>
+                <option data-min="5" data-max="10">Slightly cloudy (about 5–10 years)</option>
+                <option data-min="9" data-max="16">Clearly gray or cloudy (about 9–16 years)</option>
+              </select>
+            </label>
+            <label class="agecalc-field" for="self-coat">
+              <span>3. Coat &amp; body</span>
+              <select id="self-coat">
+                <option value="">Choose a clue</option>
+                <option data-min="0.17" data-max="1">Puppy coat (about 2–12 months)</option>
+                <option data-min="1" data-max="7">Adult coat (about 1–7 years)</option>
+                <option data-min="7" data-max="12">Gray muzzle (about 7–12 years)</option>
+                <option data-min="10" data-max="18">Muscle loss (about 10–18 years)</option>
+              </select>
+            </label>
+          </div>
+          <div class="agecalc-estimate-result">
+            <span>Estimated dog age range</span>
+            <strong id="estimated-range">Choose all three clues</strong>
+            <p>Reference estimate only. Teeth, eyes, coat, and body condition vary with care, breed, and health; this is not a veterinary diagnosis.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <div class="agecalc-mode-panel" data-calc-panel="human" role="tabpanel" hidden>
+      <div class="agecalc-age-row">
+        <label class="agecalc-field" for="human-age-years">
+          <span>Human age</span>
+          <span class="agecalc-input-unit"><input id="human-age-years" type="number" min="0" max="150" step="1" inputmode="numeric" value="54"><em>years</em></span>
+        </label>
+        <label class="agecalc-field" for="human-age-months">
+          <span>Months</span>
+          <span class="agecalc-input-unit"><input id="human-age-months" type="number" min="0" max="11" step="1" inputmode="numeric" value="0"><em>mo</em></span>
+        </label>
+      </div>
+      <p class="agecalc-hint">Reverse-solved with the same staged formula on this page.</p>
+    </div>
+
+    <div class="agecalc-mode-panel" data-calc-panel="puppy" role="tabpanel" hidden>
+      <div class="agecalc-age-row">
+        <label class="agecalc-field" for="puppy-age-weeks">
+          <span>Age</span>
+          <span class="agecalc-input-unit"><input id="puppy-age-weeks" type="number" min="0" max="78" step="1" inputmode="numeric" value="10"><em>weeks</em></span>
+        </label>
+        <label class="agecalc-field" for="puppy-age-months">
+          <span>Months</span>
+          <span class="agecalc-input-unit"><input id="puppy-age-months" type="number" min="0" max="18" step="1" inputmode="numeric" value="0"><em>mo</em></span>
+        </label>
+      </div>
+      <p class="agecalc-hint">Use weeks for young puppies; months can be added for older puppies.</p>
+    </div>
+
+    <fieldset class="agecalc-size">
+      <legend>Size</legend>
+      <div class="agecalc-size-grid" role="group" aria-label="Dog size by weight">
+        <button type="button" data-size="toy" aria-pressed="false">Under 10 lb</button>
+        <button type="button" data-size="small" aria-pressed="false">10–25 lb</button>
+        <button type="button" data-size="medium" aria-pressed="true">25–50 lb</button>
+        <button type="button" data-size="large" aria-pressed="false">50–90 lb</button>
+        <button type="button" data-size="giant" aria-pressed="false">90+ lb</button>
+      </div>
+    </fieldset>
+
+    <details class="agecalc-weight-details" id="weight-details">
+      <summary>Use an exact weight <span>optional</span></summary>
+      <div class="agecalc-weight-row">
+        <label class="agecalc-field" for="dog-weight-value">
+          <span>Weight</span>
+          <span class="agecalc-input-unit"><input id="dog-weight-value" type="number" min="0" max="400" step="0.1" inputmode="decimal" placeholder="e.g. 42"><em id="weight-unit-label">lb</em></span>
+        </label>
+        <div class="agecalc-unit-switch" role="group" aria-label="Weight unit">
+          <button type="button" data-weight-unit="lb" aria-pressed="true">lb</button>
+          <button type="button" data-weight-unit="kg" aria-pressed="false">kg</button>
+        </div>
+      </div>
+    </details>
+
+    <label class="agecalc-field agecalc-breed" for="dog-breed">
+      <span>Breed <small>optional</small></span>
+      <select id="dog-breed">
+        <option value="">Choose a breed</option>
+        <optgroup label="Popular breeds">
+          <option value="labrador-retriever">Labrador Retriever</option>
+          <option value="golden-retriever">Golden Retriever</option>
+          <option value="german-shepherd">German Shepherd</option>
+          <option value="french-bulldog">French Bulldog</option>
+          <option value="poodle">Poodle</option>
+          <option value="beagle">Beagle</option>
+          <option value="border-collie">Border Collie</option>
+          <option value="siberian-husky">Siberian Husky</option>
+          <option value="pembroke-welsh-corgi">Pembroke Welsh Corgi</option>
+          <option value="shiba-inu">Shiba Inu</option>
+          <option value="chihuahua">Chihuahua</option>
+          <option value="pomeranian">Pomeranian</option>
+          <option value="doberman-pinscher">Doberman Pinscher</option>
+          <option value="great-dane">Great Dane</option>
+          <option value="rottweiler">Rottweiler</option>
+          <option value="pug">Pug</option>
+          <option value="schnauzer">Schnauzer</option>
+          <option value="samoyed">Samoyed</option>
+          <option value="alaskan-malamute">Alaskan Malamute</option>
+        </optgroup>
+        <optgroup label="Other">
+          <option value="mixed-breed">Mixed breed</option>
+        </optgroup>
+      </select>
+    </label>
+    <p class="agecalc-breed-note" id="breed-note">Choose a breed to use its typical lifespan and default size.</p>
+  </div>
+
+  <section class="agecalc-result" aria-live="polite" aria-atomic="true">
+    <div class="agecalc-human">
+      <span class="agecalc-label" id="result-label">Human-equivalent age</span>
+      <div class="agecalc-number-line">
+        <strong class="agecalc-number" id="human-years">52</strong>
+        <span class="agecalc-number-label" id="result-unit">human years</span>
+      </div>
+      <p class="agecalc-context" id="dog-age-context">7-year-old dog · 25–50 lb</p>
+      <p class="agecalc-weight-basis" id="weight-basis">Weight basis: 25–50 lb band midpoint, slope 5.5.</p>
+    </div>
+
+    <div class="agecalc-stage">
+      <div class="agecalc-stage-heading">
+        <span class="agecalc-stage-dot" aria-hidden="true"></span>
+        <strong id="life-stage">Mature</strong>
+        <span id="life-stage-range">ages 7–10</span>
+      </div>
+      <p id="life-stage-copy">A steadier adult stage when early changes in mobility, weight, and dental health deserve closer attention.</p>
+    </div>
+
+    <div class="agecalc-progress">
+      <div class="agecalc-progress-heading">
+        <span>Estimated life journey</span>
+        <strong id="life-progress-label">58%</strong>
+      </div>
+      <div class="agecalc-track" aria-hidden="true"><span id="life-progress-bar"></span></div>
+      <p id="life-progress-copy">Using a 10–14 year lifespan estimate for this size.</p>
+    </div>
+
+    <div class="agecalc-actions">
+      <span class="agecalc-label" id="action-label">What to do in this stage</span>
+      <ol id="stage-actions">
+        <li>Schedule a wellness exam every 6–12 months.</li>
+        <li>Ask about senior bloodwork and a urine test this year.</li>
+        <li>Discuss joint support and lower-impact exercise.</li>
+      </ol>
+    </div>
+
+    <div class="agecalc-copy-row">
+      <button type="button" class="agecalc-copy" id="copy-result">Copy result</button>
+      <button type="button" class="agecalc-copy agecalc-save" id="save-image">Save as image</button>
+      <span id="copy-status" role="status"></span>
+    </div>
+  </section>
+</div></div>
+  </div>
+</section>
+
+<article class="article-shell" aria-label="How this dog age calculator works">
+
+  <section class="short-version" aria-labelledby="short-version">
+    <p class="eyebrow">The short version</p>
+    <h2 id="short-version">Dog age in human years: five things to know</h2>
+    <p><strong>A dog age calculator</strong> converts a dog's calendar age into an approximate human-equivalent age using a size-adjusted formula, rather than multiplying the dog's age by seven. This page converts one dog at a time and explains every number it shows; the same values are listed year by year in the <a href="dog-years-to-human-years/">dog years to human years chart</a>.</p>
+    <ul>
+      <li><strong>The first two years move fastest.</strong> The first calendar year counts as about 15 human years and the second adds about nine, so a two-year-old dog is roughly 24 in human terms.</li>
+      <li><strong>After year two, adult size sets the pace.</strong> Each later dog year adds about four human years for a dog under 10 lb, rising to about 6.5 for a dog over 90 lb.</li>
+      <li><strong>The &times;7 rule is not used here.</strong> It makes a one-year-old dog seven years old, which understates early development, and it ignores body size completely.</li>
+      <li><strong>&ldquo;Senior&rdquo; starts earlier in large dogs.</strong> Veterinary guidance puts small dogs at senior from about age seven and large dogs from about five to six, so there is no single senior age for every dog.</li>
+      <li><strong>The calculator is free and runs in your browser.</strong> No account, no download, and the age you enter is not saved.</li>
+    </ul>
+    <p>Every number below is an estimate for one dog, not a prediction. Two dogs of the same age can differ by five to ten human years once size and breed are taken into account.</p>
+  </section>
+
+  <p class="lede">A dog's calendar age tells only part of the story. Size, breed, early growth, and individual health all change how that age compares with human aging. This dog age calculator uses a transparent three-part formula so you can see where the estimate comes from instead of applying the familiar but inaccurate “multiply by seven” rule.</p><h2>How the dog age calculator works</h2><p>The first two years carry most of the rapid developmental change. After that, the model adds a steadier number of human-equivalent years for every additional dog year. The annual amount depends on adult size, with larger dogs advancing faster on this scale.</p><div class="formula-board">
+  <span class="formula">First dog year = 15 human years</span>
+  <span class="formula">Second dog year adds 9 → age 2 = 24 human years</span>
+  <span class="formula">From age 3 onward = 24 + (dog age − 2) × size slope</span>
+  <p>The size slope answers a simple question: how many human-equivalent years should be added for each dog year after the first two? It is applied continuously, so months are included rather than discarded.</p>
+</div><div class="table-wrap">
+<table class="data-table">
+  <caption>Annual slope used after the second birthday</caption>
+  <thead><tr><th scope="col">Weight group</th><th scope="col">Annual human-year slope</th><th scope="col">What it means</th></tr></thead>
+  <tbody>
+    <tr><td>Under 10 lb</td><td>4 years per dog year</td><td>The slowest aging slope in this model</td></tr>
+    <tr><td>10–25 lb</td><td>5 years per dog year</td><td>A moderate annual increase</td></tr>
+    <tr><td>25–50 lb</td><td>5.5 years per dog year</td><td>Slightly faster than smaller dogs</td></tr>
+    <tr><td>50–90 lb</td><td>6 years per dog year</td><td>A faster later-life slope</td></tr>
+    <tr><td>90+ lb</td><td>6.5 years per dog year</td><td>The fastest slope in this calculator</td></tr>
+  </tbody>
+</table>
+</div><p>For example, the two dogs below are both seven years old. The formula does not give them the same result because their size groups use different slopes:</p><ul>
+  <li>A 15-pound dog: 24 + (7 − 2) × 5 = <strong>49 human-equivalent years</strong>.</li>
+  <li>A 70-pound dog: 24 + (7 − 2) × 6 = <strong>54 human-equivalent years</strong>.</li>
+</ul><p>The output is rounded to the nearest whole human year for readability. Months still affect the calculation behind the displayed number. A dog aged seven years and six months receives half a year of the additional size-based progression before rounding.</p><p>If you want to begin with the finished numbers rather than calculate one dog at a time, open the <a href="dog-years-to-human-years/">dog years to human years</a> reference. It shows the staged values at common ages across five weight bands.</p><h2>Three steps: calculate a seven-year-old Labrador Retriever</h2><p>A Labrador Retriever is typically in the 50–90 pound size group in this model. We will calculate a seven-year-old Labrador step by step, then use the selected breed data for a more specific lifespan benchmark.</p><div class="steps">
+  <div class="step"><span class="step-num">01</span><div><h3>Assign 15 years to the first dog year</h3><p>The first year represents rapid physical and behavioral development, so the model begins with 15 human-equivalent years. At this point, the calculation total is 15.</p></div></div>
+  <div class="step"><span class="step-num">02</span><div><h3>Add nine years for the second dog year</h3><p>The dog has now reached calendar age two. Adding nine years to the first-year total gives 24 human-equivalent years. This 15 + 9 opening applies to every size group.</p></div></div>
+  <div class="step"><span class="step-num">03</span><div><h3>Add the size slope for every year after two</h3><p>Seven minus two leaves five later dog years. The Labrador uses the 6-year annual slope: 5 × 6 = 30. Add 30 to the opening total of 24, and the result is <strong>54 human-equivalent years</strong>. The Labrador entry also supplies a typical 10–12 year lifespan range, which the progress bar uses as its benchmark.</p></div></div>
+</div><p>The same arithmetic works for a dog aged three years and six months. Convert the months to a fraction of a year first: 3.5 dog years. Then calculate 24 + (3.5 − 2) × slope. For a 60-pound dog using the 6-year slope, the unrounded result is 33 human-equivalent years.</p><h2>Dog age conversion examples by size</h2><p>Compare three sample ages below, or open <a href="dog-years-to-human-years/">the full dog age chart</a> for every age from 1 through 20 in five weight columns.</p><div class="table-wrap">
+<table class="data-table">
+  <caption>Dog years to human years: three quick examples from the size-based formula</caption>
+  <thead><tr><th scope="col">Dog age</th><th scope="col">Under 10 lb</th><th scope="col">10–25 lb</th><th scope="col">25–50 lb</th><th scope="col">50–90 lb</th><th scope="col">90+ lb</th></tr></thead>
+  <tbody>
+    <tr><td>1 year</td><td>15</td><td>15</td><td>15</td><td>15</td><td>15</td></tr>
+    <tr><td>7 years</td><td>44</td><td>49</td><td>51.5</td><td>54</td><td>56.5</td></tr>
+    <tr><td>15 years</td><td>76</td><td>89</td><td>95.5</td><td>102</td><td>108.5</td></tr>
+  </tbody>
+</table>
+</div><p>Values appear as decimals where the slope creates a half-year result. The live calculator rounds the prominent human-equivalent number to the nearest whole year. The linked chart continues through age 20 and lets you open a row to read age-specific care notes.</p><h2>Three breeds show why context matters</h2><p>Breed does not replace the size-based age formula, but it makes the lifespan benchmark and default weight category more useful. These three examples use the same seven-year calendar age.</p><div class="breed-examples">
+  <div class="breed-example"><h3>Labrador Retriever</h3><span class="breed-age">54</span><small>human-equivalent years</small><p>Default size: 50–90 lb. Typical lifespan shown: 10–12 years. At seven, the dog is already in the mature stage and about 64% through the midpoint of that breed range.</p></div>
+  <div class="breed-example"><h3>Chihuahua</h3><span class="breed-age">44</span><small>human-equivalent years</small><p>Default size: under 10 lb. Typical lifespan shown: 14–18 years. The slower slope and longer benchmark give a lower human-equivalent age and slower lifespan progress.</p></div>
+  <div class="breed-example"><h3>Great Dane</h3><span class="breed-age">57</span><small>human-equivalent years</small><p>Default size: 90+ lb. Typical lifespan shown: 8–10 years. A giant breed reaches a higher human-equivalent age and a much fuller lifespan benchmark by seven.</p></div>
+</div><p>These are breed-wide context figures, not promises. A smaller-than-average Great Dane may need a different size selection. A mixed-breed dog may have a lifespan influenced by several body types and genetic backgrounds. The calculator lets you start with the breed default and then override size, so the human-age estimate follows the dog you are actually describing.</p><h2>Why “dog age × 7” does not work</h2><p>The multiply-by-seven shortcut treats every dog year as equal, missing rapid early development and the slower, size-dependent changes that follow. This staged estimate is a practical planning aid, not a prediction of an individual dog's lifespan or health. For the full year-by-year table, use the dog age chart; below, the focus is on what to do at each stage.</p><div class="note"><strong>Use the number as a prompt, not a verdict.</strong><br>A calculator can tell you when to ask more questions. It cannot tell you whether your dog has arthritis, dental disease, kidney changes, or another condition. Sudden appetite loss, breathing difficulty, collapse, repeated vomiting, or a major behavior change needs veterinary attention regardless of the calculated human age.</div><h2>What each life stage means and what to do</h2><p>The calculator applies six practical life-stage labels. The boundaries keep the tool easy to use, but they are not universal veterinary cutoffs. Breed, body condition, medical history, and current health can move the conversation earlier.</p><div class="life-stage-list">
+  <div class="life-stage"><h3>Puppy · ages 0–1</h3><p>This is the fastest growth and social-learning period, when routines and preventive care create the foundation for adult health. Keep the vaccine schedule your veterinarian recommends and feed a complete puppy diet in measured portions for steady growth. Practice short, positive handling and socialization sessions every day, and protect growing joints from repetitive high-impact activity.</p></div>
+  <div class="life-stage"><h3>Junior · ages 1–2</h3><p>Growth is slowing, but training, body condition, and adult routines are still being established. Book an annual wellness exam and discuss the right timing for spay or neuter and the transition to adult food. Add daily sniffing walks and joint-safe play so fitness becomes a normal habit rather than an occasional weekend challenge.</p></div>
+  <div class="life-stage"><h3>Adult · ages 3–6</h3><p>These are usually the prime adult years, with stable energy and a lower background level of age-related screening. Schedule a wellness exam every 12 months, keep meals measured, and ask what dental cleaning and preventives are due this year. Weigh the dog at home or at the clinic so gradual gain is noticed before it becomes difficult to reverse.</p></div>
+  <div class="life-stage"><h3>Mature · ages 7–10</h3><p>This is the transition into later life, when subtle changes in mobility, weight, dental health, and laboratory values become more important. Schedule a wellness exam every 6–12 months and ask about senior bloodwork and a urine test for the current year. If play is slowing, discuss joint support and lower-impact exercise before the dog starts avoiding stairs or walks.</p></div>
+  <div class="life-stage"><h3>Senior · ages 11–14</h3><p>Senior dogs often benefit from more frequent monitoring because pain, dental disease, heart changes, and organ changes can develop quietly. Schedule a wellness exam every six months and review kidney, heart, dental, and joint screening at the visit. Change to a senior formula only after a veterinary or nutrition review, especially when weight, digestion, or a medical condition changes the food choice.</p></div>
+  <div class="life-stage"><h3>Geriatric · ages 15+</h3><p>Reaching this stage is exceptional for many dogs and calls for comfort-focused, practical care. Schedule a checkup every four to six months, or sooner if appetite, breathing, mobility, or behavior changes. Track weight, water intake, and movement every week, and ask the veterinary team for a comfort plan plus a food texture the dog can chew comfortably.</p></div>
+</div><h2>Puppy ages and the reverse conversion</h2><p>A puppy's first year is packed with rapid change, so thinking in weeks and months is often more useful than starting with a dog-year total. This calculator gives the first year 15 human-equivalent years and scales that value for younger puppies, providing a practical developmental context without pretending the conversion is an exact biological measurement.</p><p>Use the <a href="#dog-age-calculator">puppy age</a> switch on this calculator when you have a puppy's age in weeks or months. It returns a human-equivalent estimate, labels the current developmental stage from neonate through adolescent, and keeps the key milestones beside the result. For the week-by-week and month-by-month numbers, the <a href="puppy-age-chart/">puppy age chart</a> runs from 2 weeks to 12 months and pairs each step with the milestones that matter at that age.</p><p>To convert in the other direction, choose the Human age tab. This <a href="#dog-age-calculator">human age</a> mode reverses the same staged formula, accepts human years and months, and returns an equivalent dog age for the selected size. The <a href="human-years-to-dog-years/">human years to dog years</a> page sets out the reverse rules and a full table from 10 to 80 human years, so you can look up an age without recalculating it.</p><h2>Turn the estimate into a useful next step</h2><p>Write down the date, the dog's age in years and months, the size group, and the breed you selected. If you send a question to your veterinarian, include the human-equivalent estimate and the lifespan benchmark shown by the tool. The most useful question is not “Is this exactly right?” but “Given this age and these changes, which screening or care step should happen next?”</p><p>Recheck the calculation after a birthday or when adult weight changes substantially. The age formula and progress benchmark are only as good as the inputs. A dog that gains or loses a large amount of weight may move to a different size category, while a breed with a major size range may need you to choose the size that reflects the individual dog.</p><p>The calculator stores no profile and sends no age or breed to a server. It runs in the browser, updates as you type, and can create a shareable link with the age, size, and breed in the query string. That makes the result easy to reopen or keep beside a care plan. See the <a href="https://agetails.com/privacy/">privacy page</a> for the site's data practices.</p>
+
+  <section class="direct-answers" aria-labelledby="direct-answers">
+    <p class="eyebrow">Straight answers</p>
+    <h2 id="direct-answers">Answers this calculator is built around</h2>
+
+    <h3>Do small dogs really live longer than large dogs?</h3>
+    <p>As a group, yes. Toy and small breeds commonly reach 14 to 16 years, while giant breeds often average eight to ten. That difference is the reason this calculator uses a size slope instead of one fixed number: a seven-year-old Chihuahua is only partway through a typical lifespan, while a seven-year-old Great Dane is already late in life. The breed you pick supplies the typical lifespan range the progress bar is measured against.</p>
+
+    <h3>How often should a senior dog see the vet?</h3>
+    <p>Once a year is the usual baseline for a healthy adult dog. Once a dog is senior for its size, many veterinarians suggest a check every six months, because a dog's year is a larger share of its remaining life than a person's. The result panel gives the practical version of this: it matches the checkup interval to the life stage the calculator assigned, so the recommendation changes when the stage changes.</p>
+
+    <h3>Can a dog age calculator predict how long my dog will live?</h3>
+    <p>No, and any calculator that claims to is overstating what it can do. The human-equivalent number describes where a dog sits on a typical aging curve for its size, and the lifespan progress bar compares that age with the typical range for the breed you selected. Neither is a forecast for an individual dog: diet, body condition, dental care, genetics, and veterinary follow-up all move the outcome.</p>
+
+    <h3>Where do these numbers come from?</h3>
+    <p>The opening of the formula follows the guideline that veterinary organisations cite and that the American Kennel Club repeats: about 15 human years for a medium-sized dog's first year, about nine more for the second, and roughly five human years for each dog year after that. This calculator keeps the 15 and the 9, and replaces the flat five with a size-adjusted slope of 4 to 6.5, because the same guidance notes that larger dogs age faster and are usually treated as senior several years earlier than small dogs.</p>
+
+    <h3>Why not use the 2019 DNA study formula, 16 &times; ln(age) + 31?</h3>
+    <p>That formula is real research. A 2019 University of California San Diego study compared DNA methylation in 104 Labrador Retrievers with human data and reported the relationship human age &asymp; 16 &times; ln(dog age) + 31. It is not the base of this calculator for two reasons. The study used a single breed, so its curve is least reliable for the very small and very large dogs where owners most need help; and the logarithmic curve returns about 31 human years for a one-year-old dog, well above the 15 that veterinary guidelines use for the first year. Both the study and the staged guideline are worth knowing. This page uses the staged one and says so plainly rather than presenting a number with no explanation.</p>
+
+    <h3>How old is my dog in human years?</h3>
+    <p>The figures below come from the same formula the calculator runs, smallest size group first.</p>
+    <div class="table-wrap">
+    <table class="data-table">
+      <caption>Dog age to human years across five adult size groups</caption>
+      <thead><tr><th scope="col">Dog age</th><th scope="col">Human-equivalent</th><th scope="col">What that means</th></tr></thead>
+      <tbody>
+        <tr><td>1 year</td><td>15</td><td>Adolescent in body, still a puppy in behaviour</td></tr>
+        <tr><td>2 years</td><td>24</td><td>Physically adult in every size group</td></tr>
+        <tr><td>3 years</td><td>28&ndash;30.5</td><td>The gap between small and giant dogs becomes visible</td></tr>
+        <tr><td>5 years</td><td>36&ndash;43.5</td><td>Settled adult; large breeds start to be watched</td></tr>
+        <tr><td>7 years</td><td>44&ndash;56.5</td><td>Mature for a small dog, senior territory for a giant breed</td></tr>
+        <tr><td>10 years</td><td>56&ndash;76</td><td>Senior care for most dogs</td></tr>
+        <tr><td>12 years</td><td>64&ndash;89</td><td>Old age for medium and large dogs</td></tr>
+        <tr><td>15 years</td><td>76&ndash;108.5</td><td>Exceptional for a large dog, ordinary for a small one</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>A seven-year-old Labrador Retriever in the 50&ndash;90 lb group is about 54 human years. A seven-year-old Chihuahua in the under-10 lb group is about 44. The calculator applies the exact slope including months, and rounds only the number it displays.</p>
+
+    <h3>When is a dog considered a senior?</h3>
+    <p>It depends on size, and the widely repeated &ldquo;seven for every dog&rdquo; answer is wrong for large breeds. The guideline veterinary organisations give is closer to seven years for small dogs and five to six years for large dogs. This page labels six life stages by calendar age, which is a simple framework rather than a size-aware one, so for a large or giant breed treat the lifespan progress bar in the result and the breed's typical lifespan range as the more useful signals. In practice, senior screening usually starts when a dog enters roughly the last quarter of its expected lifespan &mdash; around nine for a Labrador Retriever, around twelve for a Chihuahua.</p>
+
+    <h3>Who publishes AgeTails, and when was this page last checked?</h3>
+    <p>AgeTails is an independent reference site. It is not a veterinary practice, a breeder, or an insurance company. The formula and the care notes are checked against the sources named above, and this page was last reviewed on 19 November 2026. It is general information for planning, not a diagnosis: a veterinarian who has examined the dog can say more than any calculator can.</p>
+  </section>
+  
+  <section class="faq-section" id="faq">
+    <p class="eyebrow">Dog age questions</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      
+      <details class="faq-item">
+        <summary>Is a 7-year-old dog considered old?</summary>
+        <p>A 7-year-old dog is usually entering the mature stage. Many dogs still feel middle-aged at seven, but wellness exams often become more frequent and screening for dental, joint, weight, heart, and laboratory changes becomes more useful. Large and giant breeds may be further into the aging process than small breeds at the same calendar age.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>Why do large dogs age faster than small dogs?</summary>
+        <p>The formula uses a higher yearly slope for larger size groups because large and giant dogs generally have shorter average lifespans and tend to reach age-related changes earlier. A 60-pound dog at age seven therefore lands at a higher human-equivalent estimate than a 15-pound dog at age seven.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>How should I calculate the age of a mixed-breed dog?</summary>
+        <p>Start with the mixed-breed option, then choose the adult size category that best matches your dog. The calculator uses the selected size to estimate human-equivalent age and a general mixed-breed lifespan range. If you know one breed in the mix, selecting that breed and then adjusting size when needed can make the lifespan benchmark more specific.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>At what age is a dog a senior?</summary>
+        <p>This calculator labels dogs from age 11 through 14 as senior and dogs at 15 or older as geriatric. Those labels are a practical framework, not a diagnosis; individual dogs age at different rates. Your veterinarian may suggest earlier senior screening for a large or giant dog, or for a dog with a chronic condition.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>Can you estimate a dog&#39;s age by looking at its teeth?</summary>
+        <p>Teeth can help a veterinarian estimate age, especially in puppies and young dogs, but dental disease, chewing habits, and previous care make adult estimates less exact. A dog&#39;s history and physical examination are more reliable than teeth alone. Use teeth as one clue, not as a replacement for a veterinary age assessment.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>How accurate is this dog age calculator?</summary>
+        <p>This is a staged estimate, not a prediction of any individual dog&#39;s lifespan or health. The yearly slope is set by body size, so dogs of the same age in different size groups can differ by 5–10 human years. Breed, body condition, individual health, and the dog&#39;s real aging speed can all change the picture.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>How do you calculate the age of a puppy?</summary>
+        <p>For a puppy under one year, the calculator scales the first-year estimate by the puppy&#39;s fractional age. A six-month-old puppy is treated as about half of the first-year 15-year conversion, before rounding the displayed human-equivalent age. Puppy life stage and care recommendations change to junior at age one.</p>
+      </details>
+      
+      <details class="faq-item">
+        <summary>What is the basis for this dog age calculator?</summary>
+        <p>The calculator uses a transparent staged formula: 15 human years for the first dog year, nine additional years for the second, and then a fixed yearly slope based on size. Breed choices supply a typical lifespan and default size for context. The result is an educational estimate for care planning, not a prediction of an individual dog&#39;s lifespan or health.</p>
+      </details>
+      
+    </div>
+  </section>
+  
+
+  <div class="return-callout">
+    <p><strong>Looking for a cat instead?</strong> Cats age on a different curve: about 15 human years in the first year, 24 by the second, then roughly four per year.</p>
+    <a class="button-link" href="cat-age-calculator/">Open the cat age calculator</a>
+  </div>
+  <section class="related-pages" aria-labelledby="related-heading">
+    <p class="eyebrow">Keep going</p>
+    <h2 id="related-heading">The rest of AgeTails</h2>
+    <ul class="related-list">
+      <li><a href="dog-years-to-human-years/">Dog years to human years chart</a><span>Ages 1 to 20 across five weight groups, with a care note for every single year.</span></li>
+      <li><a href="puppy-age-chart/">Puppy age chart</a><span>The first twelve months of a dog's life in human years, month by month.</span></li>
+      <li><a href="human-years-to-dog-years/">Human years to dog years</a><span>The reverse conversion, for when you start from the human age instead.</span></li>
+      <li><a href="how-to-tell-a-dogs-age/">How to tell a dog's age</a><span>Teeth, eyes and coat clues for a rescue or stray with no known birth date.</span></li>
+    </ul>
+  </section>
+</article>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a 7-year-old dog considered old?","acceptedAnswer":{"@type":"Answer","text":"A 7-year-old dog is usually entering the mature stage. Many dogs still feel middle-aged at seven, but wellness exams often become more frequent and screening for dental, joint, weight, heart, and laboratory changes becomes more useful. Large and giant breeds may be further into the aging process than small breeds at the same calendar age."}},{"@type":"Question","name":"Why do large dogs age faster than small dogs?","acceptedAnswer":{"@type":"Answer","text":"The formula uses a higher yearly slope for larger size groups because large and giant dogs generally have shorter average lifespans and tend to reach age-related changes earlier. A 60-pound dog at age seven therefore lands at a higher human-equivalent estimate than a 15-pound dog at age seven."}},{"@type":"Question","name":"How should I calculate the age of a mixed-breed dog?","acceptedAnswer":{"@type":"Answer","text":"Start with the mixed-breed option, then choose the adult size category that best matches your dog. The calculator uses the selected size to estimate human-equivalent age and a general mixed-breed lifespan range. If you know one breed in the mix, selecting that breed and then adjusting size when needed can make the lifespan benchmark more specific."}},{"@type":"Question","name":"At what age is a dog a senior?","acceptedAnswer":{"@type":"Answer","text":"This calculator labels dogs from age 11 through 14 as senior and dogs at 15 or older as geriatric. Those labels are a practical framework, not a diagnosis; individual dogs age at different rates. Your veterinarian may suggest earlier senior screening for a large or giant dog, or for a dog with a chronic condition."}},{"@type":"Question","name":"Can you estimate a dog's age by looking at its teeth?","acceptedAnswer":{"@type":"Answer","text":"Teeth can help a veterinarian estimate age, especially in puppies and young dogs, but dental disease, chewing habits, and previous care make adult estimates less exact. A dog's history and physical examination are more reliable than teeth alone. Use teeth as one clue, not as a replacement for a veterinary age assessment."}},{"@type":"Question","name":"How accurate is this dog age calculator?","acceptedAnswer":{"@type":"Answer","text":"This is a staged estimate, not a prediction of any individual dog's lifespan or health. The yearly slope is set by body size, so dogs of the same age in different size groups can differ by 5–10 human years. Breed, body condition, individual health, and the dog's real aging speed can all change the picture."}},{"@type":"Question","name":"How do you calculate the age of a puppy?","acceptedAnswer":{"@type":"Answer","text":"For a puppy under one year, the calculator scales the first-year estimate by the puppy's fractional age. A six-month-old puppy is treated as about half of the first-year 15-year conversion, before rounding the displayed human-equivalent age. Puppy life stage and care recommendations change to junior at age one."}},{"@type":"Question","name":"What is the basis for this dog age calculator?","acceptedAnswer":{"@type":"Answer","text":"The calculator uses a transparent staged formula: 15 human years for the first dog year, nine additional years for the second, and then a fixed yearly slope based on size. Breed choices supply a typical lifespan and default size for context. The result is an educational estimate for care planning, not a prediction of an individual dog's lifespan or health."}}]}</script>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>AgeTails</strong><br>Clear age context for the dog or cat in front of you.</p>
+      <nav aria-label="Footer navigation">
+        <a href="">Dog age calculator</a>
+        <a href="cat-age-calculator/">Cat age calculator</a>
+        <a href="dog-years-to-human-years/">Dog years to human years</a>
+        <a href="puppy-age-chart/">Puppy age chart</a>
+        <a href="human-years-to-dog-years/">Human years to dog years</a>
+        <a href="how-to-tell-a-dogs-age/">How to tell a dog's age</a>
+        <a href="about/">About</a>
+        <a href="https://agetails.com/privacy/">Privacy</a>
+      </nav>
+    </div>
+    <div class="footer-inner footer-note">
+      <p>Estimates are for general guidance. Ask your veterinarian about your dog’s individual health.</p>
+      <p>Official site: <a href="https://agetails.com/">AgeTails – Dog Age Calculator</a>. This repository is a static mirror of the live site.</p>
+      <p>© 2026 AgeTails</p>
+    </div>
+  </footer>
+  <script src="assets/script.js"></script>
+  <script defer src="assets/rt.js"></script>
+<script defer src="assets/t-dog-age-calculator.008756868eb6.js"></script>
+<script defer src="assets/site.js"></script>
+</body>
+</html>
